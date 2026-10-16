@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LDC Academy | Treinamentos em Lean, Six Sigma e Resolução de Problemas</title>
+<meta name="description" content="Treinamentos de Lean Systems Yellow Belt, Six Sigma Green Belt e Metodologia 8D para reduzir custos e aumentar a eficiência da sua operação.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@600;700;800&family=Raleway:ital,wght@0,400;0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: { extend: {
+      colors: { cream: '#F7F1E5', brand: '#2B2579', navy: '#0F2A5F', steel: '#234B7C', gold: '#E8B730', belt: '#5B9A3C', alert: '#C8452C' },
+      fontFamily: { display: ['"League Spartan"', 'sans-serif'], body: ['Raleway', 'sans-serif'] }
+    } }
+  }
+</script>
+<style>
+  html { scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  a:focus-visible, button:focus-visible { outline: 3px solid #E8B730; outline-offset: 3px; }
+</style>
+</head>
+<body class="font-body bg-cream text-slate-800 antialiased">
+
+<!-- CABEÇALHO -->
+<header class="sticky top-0 z-30 bg-cream/95 backdrop-blur border-b border-brand/10">
+  <div class="max-w-6xl mx-auto px-5 py-3 flex items-center justify-between gap-4">
+    <a href="#inicio" class="flex items-center gap-3">
+      <span class="grid place-items-center w-10 h-10 rounded-full border-2 border-brand text-brand font-display font-bold text-lg"><img src="foto.jpg" alt="LDC Academy" class="w-full h-full object-cover rounded-full"></span>
+      <span class="font-display font-semibold tracking-widest text-brand">LDC Academy</span>
+    </a>
+    <nav class="hidden md:flex items-center gap-7 text-sm font-semibold text-brand">
+      <a href="#problemas" class="hover:underline">Desafios</a>
+      <a href="#treinamentos" class="hover:underline">Treinamentos</a>
+      <a href="#sobre" class="hover:underline">Quem ensina</a>
+    </nav>
+    <a href="#contato" class="bg-brand text-white text-sm font-bold px-4 py-2 rounded-md hover:bg-navy transition-colors">Pedir proposta</a>
+  </div>
+</header>
+
+<main>
+<!-- HERO -->
+<section id="inicio" class="relative overflow-hidden bg-gradient-to-br from-[#0b1d3a] via-[#123a5e] to-[#4a8393] text-white">
+  <svg class="absolute inset-x-0 bottom-0 w-full h-auto opacity-90" viewBox="0 0 800 320" fill="none" aria-hidden="true">
+    <g stroke="#fff" stroke-opacity=".25" stroke-width="1.5">
+      <polyline points="0,298 110,282 210,290 320,262 430,235 540,150 640,170 730,70"/>
+    </g>
+    <path d="M0 305 C 280 300, 480 280, 630 170 S 750 50, 782 28" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+    <polygon points="760,18 800,0 788,48" fill="#fff"/>
+    <g fill="#E8B730"><circle cx="430" cy="235" r="5"/><circle cx="540" cy="150" r="5"/><circle cx="730" cy="70" r="5"/></g>
+  </svg>
+  <div class="relative z-10 max-w-6xl mx-auto px-5 py-20 md:py-32">
+    <h1 class="font-display font-extrabold text-4xl sm:text-5xl lg:text-6xl leading-tight max-w-2xl">
+      Processos mais inteligentes.<br>Decisões mais precisas.<br>Resultados reais.
+    </h1>
+    <p class="mt-6 text-lg text-white/85 max-w-xl leading-relaxed">
+      Treinamentos práticos de Lean, Six Sigma e resolução de problemas para equipes que querem reduzir desperdícios e ver o resultado já na operação.
+    </p>
+    <div class="mt-9 flex flex-wrap gap-3">
+      <a href="#contato" class="bg-gold text-navy font-bold px-6 py-3 rounded-md hover:bg-white transition-colors">Solicitar proposta</a>
+      <a href="#treinamentos" class="border border-white/60 font-semibold px-6 py-3 rounded-md hover:bg-white/10 transition-colors">Ver treinamentos</a>
+    </div>
+    <p class="mt-14 md:mt-24 text-sm text-white/80 max-w-xs">
+      <span class="font-display font-bold text-2xl text-white block">€30.000 por ano</span>
+      economizados no projeto Black Belt do instrutor, com 10% menos desperdício.
+    </p>
+  </div>
+</section>
+
+<!-- PROBLEMAS -->
+<section id="problemas" class="max-w-6xl mx-auto px-5 py-20">
+  <h2 class="font-display font-bold text-3xl md:text-4xl text-brand">Principais problemas operacionais</h2>
+  <p class="mt-3 text-slate-600 max-w-xl">Se algum destes pontos é familiar na sua operação, os treinamentos foram desenhados para você.</p>
+  <div class="mt-12 grid md:grid-cols-2 gap-x-16 gap-y-10">
+    <div>
+      <h3 class="font-display font-semibold text-xl text-navy">⏱️ Baixa eficiência produtiva</h3>
+      <ul class="mt-3 divide-y divide-brand/15 border-t border-brand/15">
+        <li class="py-2">Máquinas paradas ou mal aproveitadas</li>
+        <li class="py-2">Processos lentos e pouco padronizados</li>
+      </ul>
+    </div>
+    <div>
+      <h3 class="font-display font-semibold text-xl text-navy">❌ Problemas de qualidade</h3>
+      <ul class="mt-3 divide-y divide-brand/15 border-t border-brand/15">
+        <li class="py-2">Alto índice de scrap</li>
+        <li class="py-2">Retrabalho frequente</li>
+        <li class="py-2">Falta de padronização</li>
+      </ul>
+    </div>
+    <div>
+      <h3 class="font-display font-semibold text-xl text-navy">📦 Alto nível de desperdício</h3>
+      <ul class="mt-3 divide-y divide-brand/15 border-t border-brand/15">
+        <li class="py-2">Espera, transporte e movimentação excessiva</li>
+        <li class="py-2">Estoque desnecessário</li>
+        <li class="py-2">Processos que não agregam valor</li>
+      </ul>
+    </div>
+    <div>
+      <h3 class="font-display font-semibold text-xl text-navy">🧭 Falta de organização</h3>
+      <ul class="mt-3 divide-y divide-brand/15 border-t border-brand/15">
+        <li class="py-2">Ferramentas fora do lugar</li>
+        <li class="py-2">Tempo perdido procurando material</li>
+        <li class="py-2">Ambiente sem padrão</li>
+      </ul>
+    </div>
+    <div>
+      <h3 class="font-display font-semibold text-xl text-navy">📊 Falta de visibilidade e controle</h3>
+      <ul class="mt-3 divide-y divide-brand/15 border-t border-brand/15">
+        <li class="py-2">Problemas não detectados</li>
+        <li class="py-2">Falta de dados para decisão</li>
+        <li class="py-2">Gestão reativa, não preventiva</li>
+      </ul>
+    </div>
+    <div>
+      <h3 class="font-display font-semibold text-xl text-navy">🔄 Problemas recorrentes, sem causa raiz</h3>
+      <ul class="mt-3 divide-y divide-brand/15 border-t border-brand/15">
+        <li class="py-2">Sempre os mesmos erros</li>
+        <li class="py-2">Soluções temporárias</li>
+        <li class="py-2">Falta de metodologia</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- SOLUÇÕES -->
+<section class="bg-brand text-white">
+  <div class="max-w-6xl mx-auto px-5 py-16 grid md:grid-cols-2 gap-10 items-center">
+    <p class="font-display font-bold text-3xl md:text-4xl leading-snug">Pequenas melhorias estruturadas geram grandes resultados financeiros.</p>
+    <ul class="space-y-3 text-lg">
+      <li class="flex gap-3"><span class="text-gold font-bold">✓</span>Redução de custos</li>
+      <li class="flex gap-3"><span class="text-gold font-bold">✓</span>Aumento de eficiência</li>
+      <li class="flex gap-3"><span class="text-gold font-bold">✓</span>Resolução estruturada de problemas</li>
+      <li class="flex gap-3"><span class="text-gold font-bold">✓</span>Aplicação prática imediata</li>
+    </ul>
+  </div>
+</section>
+
+<!-- TREINAMENTOS -->
+<section id="treinamentos" class="max-w-6xl mx-auto px-5 py-20">
+  <h2 class="font-display font-bold text-3xl md:text-4xl text-brand">Treinamentos</h2>
+  <p class="mt-3 text-slate-600">Transformando processos em resultados.</p>
+
+  <div class="mt-12 space-y-8">
+
+    <!-- Yellow Belt -->
+    <article class="flex flex-col md:flex-row bg-white rounded-lg overflow-hidden shadow-sm">
+      <div class="md:w-3 h-3 md:h-auto bg-gold shrink-0"></div>
+      <div class="p-7 md:p-9 grid lg:grid-cols-5 gap-8 w-full">
+        <div class="lg:col-span-2">
+          <h3 class="font-display font-bold text-2xl text-navy">Lean Systems Yellow Belt</h3>
+          <p class="mt-3 leading-relaxed">Ideal para profissionais que desejam reduzir desperdícios, aumentar eficiência e gerar resultados rápidos no dia a dia operacional.</p>
+          <p class="mt-5 font-semibold text-brand">Duração: 1 a 2 dias</p>
+          <p class="text-sm text-slate-600 mt-1">Vídeos e atividades dinâmicas, adaptáveis à necessidade da empresa.</p>
+        </div>
+        <ul class="lg:col-span-3 grid sm:grid-cols-2 gap-x-8 gap-y-4 text-sm">
+          <li><strong class="block">Sistema Toyota de Produção (TPS)</strong>Elimine desperdícios e foque no que gera valor.</li>
+          <li><strong class="block">7 formas de desperdício (Muda)</strong>Identifique perdas que impactam custo e produtividade.</li>
+          <li><strong class="block">Sistema de gestão Lean (LPMS)</strong>Estruture rotinas, indicadores e disciplina operacional.</li>
+          <li><strong class="block">Milk run e Kanban</strong>Melhore o abastecimento e reduza estoques.</li>
+          <li><strong class="block">Padrão de trabalho</strong>Crie processos mais estáveis e eficientes.</li>
+          <li><strong class="block">Redução de setup (SMED)</strong>Diminua tempos de troca e aumente a produtividade.</li>
+          <li><strong class="block">TPM, Manutenção Produtiva Total</strong>Reduza falhas e aumente a disponibilidade.</li>
+          <li><strong class="block">Gerenciamento visual (5S)</strong>Workshop opcional para organizar o ambiente e ganhar controle.</li>
+        </ul>
+      </div>
+    </article>
+
+    <!-- Green Belt -->
+    <article class="flex flex-col md:flex-row bg-white rounded-lg overflow-hidden shadow-sm">
+      <div class="md:w-3 h-3 md:h-auto bg-belt shrink-0"></div>
+      <div class="p-7 md:p-9 grid lg:grid-cols-5 gap-8 w-full">
+        <div class="lg:col-span-2">
+          <h3 class="font-display font-bold text-2xl text-navy">Six Sigma Green Belt</h3>
+          <p class="mt-3 leading-relaxed">Resolva problemas complexos com base em dados e lidere projetos de melhoria com impacto real nos resultados, seguindo o ciclo DMAIC.</p>
+          <p class="mt-5 font-semibold text-brand">Duração: 5 dias</p>
+          <p class="text-sm text-slate-600 mt-1">Recomendado o uso de software estatístico, como o Minitab.</p>
+        </div>
+        <ol class="lg:col-span-3 space-y-3 text-sm">
+          <li class="flex gap-4"><strong class="w-20 shrink-0 text-belt">Definir</strong><span>Introdução ao Six Sigma, mapeamento de processo, diagrama de causa e efeito (Ishikawa).</span></li>
+          <li class="flex gap-4"><strong class="w-20 shrink-0 text-belt">Medir</strong><span>Análise de sistemas de medição (MSA: Gage R&amp;R e atributo) e capacidade de processo.</span></li>
+          <li class="flex gap-4"><strong class="w-20 shrink-0 text-belt">Analisar</strong><span>Análises gráficas (multivariável, gráfico de caixas) e teste de hipóteses.</span></li>
+          <li class="flex gap-4"><strong class="w-20 shrink-0 text-belt">Melhorar</strong><span>Projeto de experimentos (DOE).</span></li>
+          <li class="flex gap-4"><strong class="w-20 shrink-0 text-belt">Controlar</strong><span>Controle estatístico de processo (SPC).</span></li>
+        </ol>
+      </div>
+    </article>
+
+    <!-- 8D -->
+    <article class="flex flex-col md:flex-row bg-white rounded-lg overflow-hidden shadow-sm">
+      <div class="md:w-3 h-3 md:h-auto bg-alert shrink-0"></div>
+      <div class="p-7 md:p-9 grid lg:grid-cols-5 gap-8 w-full">
+        <div class="lg:col-span-2">
+          <h3 class="font-display font-bold text-2xl text-navy">Metodologia 8D: resolução de problemas</h3>
+          <p class="mt-3 leading-relaxed">Aprenda a resolver problemas de forma definitiva e evitar reincidência. Você vai dominar uma metodologia prática, amplamente usada na indústria, para identificar causas raiz e implementar soluções eficazes.</p>
+          <p class="mt-5 font-semibold text-brand">Duração: 1 dia</p>
+        </div>
+        <ol class="lg:col-span-3 grid sm:grid-cols-2 gap-x-8 gap-y-3 text-sm">
+          <li><strong class="text-alert">1D</strong> Montando a equipe</li>
+          <li><strong class="text-alert">2D</strong> Definição do problema</li>
+          <li><strong class="text-alert">3D</strong> Contenção e correção</li>
+          <li><strong class="text-alert">4D</strong> Causa raiz (Ishikawa e 5 porquês)</li>
+          <li><strong class="text-alert">5D</strong> Ações corretivas</li>
+          <li><strong class="text-alert">6D</strong> Confirmação de efetividade</li>
+          <li><strong class="text-alert">7D</strong> Prevenção</li>
+          <li><strong class="text-alert">8D</strong> Encerramento e reconhecimento da equipe</li>
+        </ol>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- QUEM ENSINA -->
+<section id="sobre" class="bg-white">
+  <div class="max-w-6xl mx-auto px-5 py-20 grid md:grid-cols-5 gap-12 items-center">
+    <div class="md:col-span-2 grid place-items-center">
+      <img src="foto.jpg" alt="Lucas Cayres" class="w-56 h-56 md:w-72 md:h-72 rounded-full border-4 border-gold object-cover">
+    </div>
+    <div class="md:col-span-3">
+      <h2 class="font-display font-bold text-3xl md:text-4xl text-brand">Quem ensina</h2>
+      <p class="mt-2 font-semibold text-navy">Lucas Cayres, Engenheiro Químico e Lean Six Sigma Black Belt</p>
+      <ul class="mt-6 space-y-2">
+        <li class="flex gap-3"><span class="text-brand font-bold">✓</span>Engenheiro Químico formado pela UNIFESP</li>
+        <li class="flex gap-3"><span class="text-brand font-bold">✓</span>Cerca de 10 anos de experiência internacional</li>
+        <li class="flex gap-3"><span class="text-brand font-bold">✓</span>Atuação na Irlanda, no Reino Unido e na Alemanha</li>
+        <li class="flex gap-3"><span class="text-brand font-bold">✓</span>Especialista em qualidade e melhoria contínua</li>
+        <li class="flex gap-3"><span class="text-brand font-bold">✓</span>Foco em redução de custos e eficiência</li>
+      </ul>
+      <blockquote class="mt-8 border-l-4 border-gold pl-5 font-display font-semibold text-xl text-navy leading-snug">
+        Meu projeto Black Belt reduziu o desperdício em 10% e gerou uma economia de €30.000 por ano.
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+<!-- CONTATO -->
+<section id="contato" class="bg-navy text-white">
+  <div class="max-w-6xl mx-auto px-5 py-20 text-center">
+    <h2 class="font-display font-bold text-3xl md:text-5xl">Vamos gerar resultados juntos?</h2>
+    <p class="mt-4 text-white/80 max-w-xl mx-auto">Conte qual é o desafio da sua operação e receba uma proposta de treinamento sob medida.</p>
+    <div class="mt-9 flex flex-wrap justify-center gap-3">
+      <a href="https://wa.me/491604958580" target="_blank" rel="noopener" class="bg-gold text-navy font-bold px-6 py-3 rounded-md hover:bg-white transition-colors">Chamar no WhatsApp</a>
+      <a href="mailto:lucascayres.engineer@gmail.com" class="border border-white/60 font-semibold px-6 py-3 rounded-md hover:bg-white/10 transition-colors">lucascayres.engineer@gmail.com</a>
+      <a href="https://www.linkedin.com/in/lucas-cayres/" target="_blank" rel="noopener" class="border border-white/60 font-semibold px-6 py-3 rounded-md hover:bg-white/10 transition-colors">LinkedIn</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="bg-[#0b1d3a] text-white/70 text-sm">
+  <div class="max-w-6xl mx-auto px-5 py-6 flex flex-wrap justify-between gap-2">
+    <span>LDC Academy · Lucas Cayres, Driving Operational Excellence through Lean</span>
+    <span>Protótipo para validação</span>
+  </div>
+</footer>
+
+</body>
+</html>
